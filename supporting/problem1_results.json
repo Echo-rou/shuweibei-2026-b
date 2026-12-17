@@ -1,0 +1,15 @@
+{
+  "vehicle_geometry": "disk_to_original_rectangle",
+  "target_xy": [
+    84.64101615137756,
+    70.0
+  ],
+  "station_xy": [
+    80.5,
+    63.648651
+  ],
+  "horizontal_distance_m": 7.582060992,
+  "elevation_deg": 79.999998938,
+  "quality_Q_per_m": 0.131890261,
+  "tie_break": "Minimum distance to the dispatch center on the feasible elevation-limit arc."
+}

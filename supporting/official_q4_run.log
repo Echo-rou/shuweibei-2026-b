@@ -1,0 +1,185 @@
+Generated formal scenarios: 10
+Generated formal scenarios: 20
+Generated formal scenarios: 30
+Generated formal scenarios: 40
+Generated formal scenarios: 50
+Generated formal scenarios: 60
+{
+  "baseline_sha256": "CFF9212232F304F3E179DB392D51615185FE35186F1906C86B4446DC64A86F06",
+  "formal_cases": 62,
+  "verification_cases": 3,
+  "policy_scenario_timelines": 195,
+  "individual_vehicle_timelines": 975,
+  "t1_partner_failure_cases": [
+    "F_V3_only",
+    "F_V5_only",
+    "N1_F3_C8",
+    "N1_F5_C8",
+    "N1_F3_C20",
+    "N1_F5_C20",
+    "N1_F3_C30",
+    "N1_F5_C30",
+    "N2_F3_C8",
+    "N2_F5_C8",
+    "N2_F3_C20",
+    "N2_F5_C20",
+    "N2_F3_C30",
+    "N2_F5_C30",
+    "N3_F3_C8",
+    "N3_F5_C8",
+    "N3_F3_C20",
+    "N3_F5_C20",
+    "N3_F3_C30",
+    "N3_F5_C30"
+  ],
+  "no_disturbance_exact": true,
+  "duplicate_replay_exact": true,
+  "losses_against_enhanced": [
+    {
+      "id": "N2_only",
+      "recovery_s": 5.0,
+      "n": 4,
+      "reschedule_last_s": 32.00966474092631,
+      "enhanced_last_s": 31.11261566182189,
+      "delay_s": 0.8970490791044199
+    },
+    {
+      "id": "N3_only",
+      "recovery_s": 5.0,
+      "n": 4,
+      "reschedule_last_s": 35.52466181969612,
+      "enhanced_last_s": 31.88900549877707,
+      "delay_s": 3.6356563209190504
+    },
+    {
+      "id": "F_V5_only",
+      "recovery_s": 5.0,
+      "n": 3,
+      "reschedule_last_s": 25.21433107876881,
+      "enhanced_last_s": 10.83512014065418,
+      "delay_s": 14.379210938114632
+    },
+    {
+      "id": "C_8_only",
+      "recovery_s": 8.0,
+      "n": 3,
+      "reschedule_last_s": 25.311709442778543,
+      "enhanced_last_s": 10.83512014065418,
+      "delay_s": 14.476589302124363
+    },
+    {
+      "id": "N1_F5_C8",
+      "recovery_s": 8.0,
+      "n": 4,
+      "reschedule_last_s": 32.780328153080745,
+      "enhanced_last_s": 31.848730773727098,
+      "delay_s": 0.9315973793536472
+    },
+    {
+      "id": "N2_F5_C8",
+      "recovery_s": 8.0,
+      "n": 4,
+      "reschedule_last_s": 37.921658142603064,
+      "enhanced_last_s": 32.69536919602752,
+      "delay_s": 5.2262889465755435
+    },
+    {
+      "id": "N2_F5_C20",
+      "recovery_s": 20.0,
+      "n": 4,
+      "reschedule_last_s": 36.092580963995644,
+      "enhanced_last_s": 34.872717677137466,
+      "delay_s": 1.2198632868581782
+    },
+    {
+      "id": "N2_F5_C30",
+      "recovery_s": 30.0,
+      "n": 4,
+      "reschedule_last_s": 45.76035028577475,
+      "enhanced_last_s": 44.872717677137466,
+      "delay_s": 0.8876326086372828
+    },
+    {
+      "id": "N3_F5_C8",
+      "recovery_s": 8.0,
+      "n": 4,
+      "reschedule_last_s": 36.07179709705301,
+      "enhanced_last_s": 35.096689129841984,
+      "delay_s": 0.9751079672110237
+    },
+    {
+      "id": "N2_C8",
+      "recovery_s": 8.0,
+      "n": 4,
+      "reschedule_last_s": 31.312902627523517,
+      "enhanced_last_s": 31.11261566182189,
+      "delay_s": 0.20028696570162552
+    },
+    {
+      "id": "N3_C8",
+      "recovery_s": 8.0,
+      "n": 4,
+      "reschedule_last_s": 35.75831571249087,
+      "enhanced_last_s": 31.88900549877707,
+      "delay_s": 3.869310213713799
+    }
+  ],
+  "summaries": {
+    "all": {
+      "n": 62,
+      "means": {
+        "keep": 0.8333333333333334,
+        "enhanced": 0.8333333333333334,
+        "reschedule": 1.0
+      },
+      "mean_latest_s": {
+        "keep": 51.98926862543077,
+        "enhanced": 49.989344898276975,
+        "reschedule": 37.230868025919705
+      },
+      "reschedule_vs_keep": [
+        53,
+        7,
+        2
+      ],
+      "reschedule_vs_enhanced": [
+        49,
+        11,
+        2
+      ],
+      "enhanced_vs_keep": [
+        14,
+        0,
+        48
+      ]
+    },
+    "duration_check": {
+      "n": 43,
+      "means": {
+        "keep": 0.8294573643410853,
+        "enhanced": 0.8294573643410853,
+        "reschedule": 1.0
+      },
+      "mean_latest_s": {
+        "keep": 52.64257233769074,
+        "enhanced": 50.60041950398586,
+        "reschedule": 37.51210588363441
+      },
+      "reschedule_vs_keep": [
+        38,
+        3,
+        2
+      ],
+      "reschedule_vs_enhanced": [
+        36,
+        5,
+        2
+      ],
+      "enhanced_vs_keep": [
+        10,
+        0,
+        33
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "z_0.975": 1.959963984540054,
+  "linear_first_order_smax_m": 66.922299,
+  "linear_first_order_prob_at_smax": 0.94979821,
+  "nonlinear_boundary_smax_m": 66.837258,
+  "prob_at_boundary_low": 0.9500237,
+  "prob_at_boundary_high": 0.94997629,
+  "prob_at_80m_nonlinear": 0.91506823,
+  "constraint_at_80m": {
+    "Bmax_sigma_p_m": 1.636745,
+    "feasible_region": "0 <= a <= Bmax, 0 <= b <= (Bmax-a)/80",
+    "example_a": 0.3,
+    "example_b_max_given_a03": 0.01670931,
+    "example_prob_a03_bmax": 0.95,
+    "example_prob_a03_b0005": 0.99958461
+  },
+  "unit_note": "all sigma_az and bearing limits are converted from degrees to radians before atan/normal CDF"
+}

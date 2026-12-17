@@ -1,0 +1,82 @@
+{
+  "source": {
+    "path_from_workspace_root": "01_赛题/B题/B_Problem.pdf",
+    "sha256": "9585081e724cef939d4e5713ea72f9eddefd4469a3b519a8ce184677d407692a"
+  },
+  "field": {
+    "source_page": 1,
+    "x_bounds_m": [0, 100],
+    "y_bounds_m": [0, 100],
+    "dispatch_center_xy_m": [50, 50],
+    "azimuth_reference": "counterclockwise from east",
+    "buildings": {
+      "B1": {"x_bounds_m": [22, 34], "y_bounds_m": [16, 26], "height_m": 20},
+      "B2": {"x_bounds_m": [63, 79], "y_bounds_m": [59, 71], "height_m": 28},
+      "B3": {"x_bounds_m": [10, 24], "y_bounds_m": [65, 76], "height_m": 12},
+      "B4": {"x_bounds_m": [72, 86], "y_bounds_m": [22, 34], "height_m": 24},
+      "B5": {"x_bounds_m": [41, 51], "y_bounds_m": [38, 46], "height_m": 32}
+    }
+  },
+  "vehicles": {
+    "source_pages": [1, 2, 3],
+    "initial_xy_m": {
+      "V1": [15, 14],
+      "V2": [88, 10],
+      "V3": [14, 86],
+      "V4": [88, 68],
+      "V5": [50, 93]
+    },
+    "disk_radius_m": 1.5,
+    "speed_m_per_s": 3,
+    "camera_height_m": 2,
+    "gimbal_elevation_bounds_deg": [-10, 80],
+    "gimbal_pan_speed_limit_deg_per_s": 30,
+    "gimbal_tilt_speed_limit_deg_per_s": 30,
+    "joint_observation_duration_s": 5
+  },
+  "base_alerts": {
+    "source_page": 2,
+    "T1": {"azimuth_deg": 30, "horizontal_range_from_center_m": 40, "altitude_m": 45},
+    "T2": {"azimuth_deg": 150, "horizontal_range_from_center_m": 45, "altitude_m": 35},
+    "T3": {"azimuth_deg": 285, "horizontal_range_from_center_m": 38, "altitude_m": 55}
+  },
+  "problem_2_1": {
+    "source_page": 4,
+    "initial_travel_time_limit_s": 30,
+    "bearing_measurement_std_deg": 1
+  },
+  "problem_2_2": {
+    "source_page": 4,
+    "base_alert_release_time_s": 0,
+    "vehicles_per_alert": 2
+  },
+  "problem_3": {
+    "source_page": 4,
+    "position_std_intercept_m": 0.3,
+    "position_std_slope_m_per_m": 0.02,
+    "gimbal_zero_offset_std_deg": 0.8,
+    "gimbal_control_std_deg": 0.6,
+    "vehicle_to_target_horizontal_range_m": 40,
+    "bearing_error_wrap_deg": {"bounds": [-180, 180], "upper_inclusive": false},
+    "absolute_bearing_error_limit_deg": 5,
+    "required_probability": 0.95,
+    "alternative_cumulative_travel_distance_m": 80
+  },
+  "problem_4": {
+    "source_page": 5,
+    "disturbance_time_s": 5,
+    "evaluation_window_s": [0, 60],
+    "vehicles_failed_if_failure_occurs": 1,
+    "failure_selection": "uniform over the five vehicles",
+    "new_alert": {
+      "vehicles_required": 2,
+      "azimuth_deg": {"bounds": [0, 360], "upper_inclusive": false},
+      "horizontal_range_from_center_bounds_m": [30, 50],
+      "altitude_m": 50
+    },
+    "communication_outage_wording": {
+      "recovery_time_s": {"bounds": [5, 30], "lower_inclusive": false, "upper_inclusive": true},
+      "duration_s": {"bounds": [5, 30], "lower_inclusive": true, "upper_inclusive": true}
+    }
+  }
+}

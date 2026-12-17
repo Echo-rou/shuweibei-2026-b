@@ -1,0 +1,4 @@
+﻿alert_id,azimuth_deg,horizontal_range_from_center_m,altitude_m
+T1,30,40,45
+T2,150,45,35
+T3,285,38,55

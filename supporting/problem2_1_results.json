@@ -1,0 +1,147 @@
+{
+  "problem": "2(1)",
+  "case_A": {
+    "criterion": "continuous global optimum certified by attaining the analytical lower bound",
+    "distance_regime": "A_allow_near_target",
+    "r_min_m": 5.818790363379347,
+    "elevation_limit_min_r_m": 5.818790363379347,
+    "target_xy": [
+      11.02885682970026,
+      72.5
+    ],
+    "theoretical_lower_bound_m": 0.10155705032428688,
+    "sigma_major_m": 0.10155705032428691,
+    "intersection_angle_deg": 90.00000000000003,
+    "baseline_m": 8.229012248496941,
+    "station1": {
+      "vehicle": "V5",
+      "xy": [
+        13.938252011389935,
+        77.5392202739826
+      ],
+      "travel_s": 13.078758765989194,
+      "elevation_deg": 80.0,
+      "phi_deg": 60,
+      "r_m": 5.818790363379347
+    },
+    "station2": {
+      "vehicle": "V3",
+      "xy": [
+        5.98963655571766,
+        75.40939518168967
+      ],
+      "travel_s": 4.4262704758334355,
+      "elevation_deg": 80.0,
+      "phi_deg": 150,
+      "r_m": 5.818790363379347
+    }
+  },
+  "case_B": {
+    "criterion": "continuous global optimum certified by attaining the analytical lower bound",
+    "distance_regime": "B_no_near_target",
+    "r_min_m": 10.0,
+    "elevation_limit_min_r_m": 5.818790363379347,
+    "target_xy": [
+      11.02885682970026,
+      72.5
+    ],
+    "theoretical_lower_bound_m": 0.17453292519943295,
+    "sigma_major_m": 0.17453292519943303,
+    "intersection_angle_deg": 90.0,
+    "baseline_m": 14.14213562373095,
+    "station1": {
+      "vehicle": "V5",
+      "xy": [
+        19.600529836721385,
+        77.65038074910055
+      ],
+      "travel_s": 11.351644997559946,
+      "elevation_deg": 73.1416012322617,
+      "phi_deg": 31,
+      "r_m": 10.0
+    },
+    "station2": {
+      "vehicle": "V3",
+      "xy": [
+        5.878476080599717,
+        81.07167300702112
+      ],
+      "travel_s": 3.166623819413898,
+      "elevation_deg": 73.14160123226173,
+      "phi_deg": 121,
+      "r_m": 10.0
+    }
+  },
+  "grid_reference": {
+    "case_A": {
+      "criterion": "min sigma_major of bearing-intersection error ellipse",
+      "distance_regime": "A_allow_near_target",
+      "r_min_m": 5.9,
+      "elevation_limit_min_r_m": 5.818790363379347,
+      "target_xy": [
+        11.02885682970026,
+        72.5
+      ],
+      "station1": {
+        "vehicle": "V1",
+        "xy": [
+          6.317,
+          68.949
+        ],
+        "travel_s": 18.544,
+        "elevation_deg": 79.863,
+        "phi_deg": 217.0,
+        "r_m": 5.9
+      },
+      "station2": {
+        "vehicle": "V3",
+        "xy": [
+          7.478,
+          77.212
+        ],
+        "travel_s": 3.648,
+        "elevation_deg": 79.863,
+        "phi_deg": 127.0,
+        "r_m": 5.9
+      },
+      "baseline_m": 8.344,
+      "intersection_angle_deg": 90.0,
+      "sigma_major_m": 0.102974
+    },
+    "case_B": {
+      "criterion": "min sigma_major of bearing-intersection error ellipse",
+      "distance_regime": "B_no_near_target",
+      "r_min_m": 10.0,
+      "elevation_limit_min_r_m": 5.818790363379347,
+      "target_xy": [
+        11.02885682970026,
+        72.5
+      ],
+      "station1": {
+        "vehicle": "V1",
+        "xy": [
+          4.941,
+          80.434
+        ],
+        "travel_s": 22.397,
+        "elevation_deg": 73.142,
+        "phi_deg": 127.5,
+        "r_m": 10.0
+      },
+      "station2": {
+        "vehicle": "V3",
+        "xy": [
+          18.962,
+          78.588
+        ],
+        "travel_s": 2.973,
+        "elevation_deg": 73.142,
+        "phi_deg": 37.5,
+        "r_m": 10.0
+      },
+      "baseline_m": 14.142,
+      "intersection_angle_deg": 90.0,
+      "sigma_major_m": 0.174533
+    }
+  }
+}

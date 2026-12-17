@@ -1,0 +1,173 @@
+{
+  "nonlinear_probability_reference": {
+    "z_0.975": 1.959963984540054,
+    "linear_first_order_smax_m": 66.922299,
+    "linear_first_order_prob_at_smax": 0.94979821,
+    "nonlinear_boundary_smax_m": 66.837258,
+    "prob_at_boundary_low": 0.9500237,
+    "prob_at_boundary_high": 0.94997629,
+    "prob_at_80m_nonlinear": 0.91506823,
+    "constraint_at_80m": {
+      "Bmax_sigma_p_m": 1.636745,
+      "feasible_region": "0 <= a <= Bmax, 0 <= b <= (Bmax-a)/80",
+      "example_a": 0.3,
+      "example_b_max_given_a03": 0.01670931,
+      "example_prob_a03_bmax": 0.95,
+      "example_prob_a03_b0005": 0.99958461
+    },
+    "unit_note": "all sigma_az and bearing limits are converted from degrees to radians before atan/normal CDF"
+  },
+  "direction_checks": [
+    {
+      "phi_deg": 0.0,
+      "dx_m": 0.0,
+      "dy_m": 1.0,
+      "error_deg": -1.4320961841646465
+    },
+    {
+      "phi_deg": 90.0,
+      "dx_m": 1.0,
+      "dy_m": 0.0,
+      "error_deg": 1.4320961841646465
+    },
+    {
+      "phi_deg": 90.0,
+      "dx_m": -1.0,
+      "dy_m": 0.0,
+      "error_deg": -1.4320961841646465
+    }
+  ],
+  "parameters": {
+    "D_m": 40.0,
+    "sigma_p_model_original": {
+      "a": 0.3,
+      "b": 0.02
+    },
+    "sigma_zero_deg": 0.8,
+    "sigma_control_deg": 0.6,
+    "limit_deg": 5.0,
+    "target_prob": 0.95,
+    "z_0_975": 1.959963984540054,
+    "sd_limit_deg": 2.55106728462327,
+    "sd_limit_rad": 0.04452452355658737,
+    "var_limit_deg2": 6.507944290675145,
+    "var_limit_rad2": 0.0019824331979411036,
+    "fixed_var_deg2": 1.0,
+    "fixed_sd_deg": 1.0,
+    "mc_n": 200000,
+    "mc_seed": 20251120
+  },
+  "isotropic_case": {
+    "definition": "sigma_x=sigma_y=sigma_p (题目给定); also conservative kappa=1",
+    "s_max_analytic_m": 66.9222992390813,
+    "s_max_brentq_m": 66.92229923908141,
+    "sigma_p_max": 1.638445984781626,
+    "prob_at_smax": 0.95,
+    "sd_at_80_deg": 2.899453711859184,
+    "prob_at_80": 0.9153756669066699
+  },
+  "single_axis_sensitivity": {
+    "definition": "kappa=sin^2(phi); worst kappa=1, uniform mean kappa=0.5",
+    "s_max_analytic_m": 100.85562664469587,
+    "s_max_brentq_m": 100.85562664469587,
+    "sigma_p_max": 2.3171125328939173,
+    "budget_m": 2.3171125328939173,
+    "b_max_global": 0.028963906661173967,
+    "prob_at_80": 0.9788608744395129
+  },
+  "phi_dependence": {
+    "isotropic_deg2": 7.406831827213998,
+    "single_axis_max_deg2": 7.406831827213998,
+    "single_axis_mean_deg2": 3.698279414420304,
+    "single_axis_argmax_deg": -90.0
+  },
+  "constraint_at_s80": {
+    "radicand": 0.0016778157781543951,
+    "budget_m": 1.638445984781626,
+    "b_max_global": 0.020480574809770325,
+    "b_max_with_a03": 0.016730574809770325,
+    "feasible_region": "0 <= a <= B, 0 <= b <= (B-a)/80",
+    "typical_pair": {
+      "a": 0.3,
+      "b": 0.005,
+      "sigma_p_at_80": 0.7,
+      "prob": 0.9995857049481278,
+      "feasible": true
+    }
+  },
+  "variance_contributions_deg2_at_s80": {
+    "localization_deg2": 7.406831827213998,
+    "gimbal_zero_deg2": 0.6400000000000001,
+    "gimbal_control_deg2": 0.36
+  },
+  "monte_carlo": {
+    "rows": [
+      {
+        "case": "isotropic",
+        "s": 0.0,
+        "phi_deg": 90.0,
+        "n": 200000,
+        "prob": 0.999995,
+        "mc_se": 4.9999875000007525e-06,
+        "delta_mean_deg": -0.0006054681628455261,
+        "delta_sd_deg": 1.0867369001837708,
+        "analytical_prob": 0.9999956478548808
+      },
+      {
+        "case": "isotropic",
+        "s": 40.0,
+        "phi_deg": 90.0,
+        "n": 200000,
+        "prob": 0.992865,
+        "mc_se": 0.00018820323821603074,
+        "delta_mean_deg": 0.0020288417081961597,
+        "delta_sd_deg": 1.8656315040256233,
+        "analytical_prob": 0.9926217582327466
+      },
+      {
+        "case": "isotropic",
+        "s": 80.0,
+        "phi_deg": 90.0,
+        "n": 200000,
+        "prob": 0.91458,
+        "mc_se": 0.0006249936943681914,
+        "delta_mean_deg": 0.004667542568864896,
+        "delta_sd_deg": 2.9026256640410737,
+        "analytical_prob": 0.9153756669066699
+      },
+      {
+        "case": "isotropic",
+        "s": 66.9222992390813,
+        "phi_deg": 90.0,
+        "n": 200000,
+        "prob": 0.95069,
+        "mc_se": 0.0004841411152752881,
+        "delta_mean_deg": 0.0038031843493688457,
+        "delta_sd_deg": 2.552710918094128,
+        "analytical_prob": 0.95
+      },
+      {
+        "case": "single_axis",
+        "s": 80.0,
+        "phi_deg": 45.0,
+        "n": 200000,
+        "prob": 0.97842,
+        "mc_se": 0.00032491770958198045,
+        "delta_mean_deg": 0.06761037238060018,
+        "delta_sd_deg": 2.1738232729054188,
+        "analytical_prob": 0.9788608744395129
+      }
+    ]
+  },
+  "mc_variance_check_at_s80": {
+    "s": 80.0,
+    "n": 200000,
+    "var_total_mc_deg2": 8.414347402529202,
+    "var_total_theory_deg2": 8.406831827213999,
+    "relative_error": 0.0008939842582402768
+  },
+  "operational_insight": {
+    "dominant_error": "localization error at s=80m under given isotropic model",
+    "recommendation": "reduce odometry/IMU drift b first; gimbal fixed errors are secondary"
+  }
+}
